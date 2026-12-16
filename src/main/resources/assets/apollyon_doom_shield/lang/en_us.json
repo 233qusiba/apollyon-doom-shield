@@ -1,0 +1,19 @@
+{
+  "key.categories.apollyon_doom_shield": "Apollyon Doom Shield",
+  "key.apollyon_doom_shield.open": "Open Apollyon Doom Shield",
+  "screen.apollyon_doom_shield.title": "Apollyon Doom Shield",
+  "screen.apollyon_doom_shield.search": "Search item name or ID",
+  "screen.apollyon_doom_shield.tab.added": "Added (%s)",
+  "screen.apollyon_doom_shield.tab.unadded": "Not Added (%s)",
+  "screen.apollyon_doom_shield.button.add": "Add",
+  "screen.apollyon_doom_shield.button.remove": "Remove",
+  "screen.apollyon_doom_shield.inert_curios.off": "Inert Curios: OFF",
+  "screen.apollyon_doom_shield.inert_curios.on": "Inert Curios: ON",
+  "screen.apollyon_doom_shield.inert_curios.tooltip": "When enabled, curios that would be taken during the Apollyon Doom phase stay equipped but are temporarily inert, as if not worn: no attribute bonuses and no special abilities.\nItems on the protection list are unaffected and keep their normal behavior; effects return when the Doom phase ends. When disabled, the original confiscation rule applies.",
+  "screen.apollyon_doom_shield.empty": "No matching items",
+  "screen.apollyon_doom_shield.results": "Matches: %s",
+  "screen.apollyon_doom_shield.footer": "Click a row to add/remove · Toggle inert curios below · Saved per world",
+  "tooltip.apollyon_doom_shield.protected": "Apollyon Doom Shield: protected",
+  "config.apollyon_doom_shield.enable_ui_keybind": "Enable Management UI Key Bind",
+  "config.apollyon_doom_shield.enable_ui_keybind.tooltip": "Whether to enable the key binding that opens the Apollyon Doom Shield management screen. When disabled, the category and key entry are hidden under Controls → Key Binds and the key does nothing. Re-enable it to restore them. Changes apply immediately."
+}

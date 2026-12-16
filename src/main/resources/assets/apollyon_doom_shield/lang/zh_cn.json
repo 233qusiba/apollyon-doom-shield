@@ -1,0 +1,19 @@
+{
+  "key.categories.apollyon_doom_shield": "亚坡伦末日屏蔽",
+  "key.apollyon_doom_shield.open": "打开亚坡伦末日屏蔽",
+  "screen.apollyon_doom_shield.title": "亚坡伦末日屏蔽",
+  "screen.apollyon_doom_shield.search": "搜索物品名称或 ID",
+  "screen.apollyon_doom_shield.tab.added": "已添加 (%s)",
+  "screen.apollyon_doom_shield.tab.unadded": "未添加 (%s)",
+  "screen.apollyon_doom_shield.button.add": "添加",
+  "screen.apollyon_doom_shield.button.remove": "移除",
+  "screen.apollyon_doom_shield.inert_curios.off": "饰品失效保留：关",
+  "screen.apollyon_doom_shield.inert_curios.on": "饰品失效保留：开",
+  "screen.apollyon_doom_shield.inert_curios.tooltip": "开启后，亚坡伦末日阶段本应被收走的饰品会留在饰品栏中，但会暂时失效，等同于未佩戴：不提供属性加成，也不会触发特殊能力。\n已经加入保护名单的物品不受影响，仍按原规则生效；离开末日阶段后恢复。关闭时恢复原本的收走规则。",
+  "screen.apollyon_doom_shield.empty": "没有匹配的物品",
+  "screen.apollyon_doom_shield.results": "匹配：%s 项",
+  "screen.apollyon_doom_shield.footer": "点击物品行添加/移除 · 下方按钮切换饰品失效保留 · 按世界保存",
+  "tooltip.apollyon_doom_shield.protected": "亚坡伦末日屏蔽：不可夺取",
+  "config.apollyon_doom_shield.enable_ui_keybind": "启用管理界面快捷键",
+  "config.apollyon_doom_shield.enable_ui_keybind.tooltip": "是否启用打开“亚坡伦末日屏蔽”管理界面的快捷键。关闭后，“控制 → 按键绑定”中“亚坡伦末日屏蔽”的分类和按键会被隐藏，按原快捷键也不会打开界面；重新开启即可恢复。修改立即生效。"
+}
