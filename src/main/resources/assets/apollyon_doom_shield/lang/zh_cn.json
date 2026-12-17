@@ -9,7 +9,7 @@
   "screen.apollyon_doom_shield.button.remove": "移除",
   "screen.apollyon_doom_shield.inert_curios.off": "饰品失效保留：关",
   "screen.apollyon_doom_shield.inert_curios.on": "饰品失效保留：开",
-  "screen.apollyon_doom_shield.inert_curios.tooltip": "开启后，亚坡伦末日阶段本应被收走的饰品会留在饰品栏中，但会暂时失效，等同于未佩戴：不提供属性加成，也不会触发特殊能力。\n已经加入保护名单的物品不受影响，仍按原规则生效；离开末日阶段后恢复。关闭时恢复原本的收走规则。",
+  "screen.apollyon_doom_shield.inert_curios.tooltip": "开启后，亚坡伦末日阶段本应被收走的饰品会留在饰品栏中。其普通属性加成和特殊能力会暂时失效，但增加或调整饰品栏位的效果仍会保留并正常生效。\n已经加入保护名单的物品不受影响，仍按原规则生效；离开末日阶段后恢复。关闭时恢复原本的收走规则。",
   "screen.apollyon_doom_shield.empty": "没有匹配的物品",
   "screen.apollyon_doom_shield.results": "匹配：%s 项",
   "screen.apollyon_doom_shield.footer": "点击物品行添加/移除 · 下方按钮切换饰品失效保留 · 按世界保存",
