@@ -1,12 +1,12 @@
 modLoader="javafml"
 loaderVersion="[47,)"
-license="All Rights Reserved"
+license="MIT"
 
 [[mods]]
 modId="apollyon_doom_shield"
 version="${mod_version}"
 displayName="亚坡伦末日屏蔽"
-authors="han"
+authors="233qusiba"
 description='''亚坡伦末日屏蔽：管理亚坡伦末日阶段不会收走的物品清单，并可让原本会被收走的饰品保留但暂时失效。'''
 
 [[dependencies.apollyon_doom_shield]]
