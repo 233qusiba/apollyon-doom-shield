@@ -1,5 +1,20 @@
 # 更新日志
 
+## 1.1.2
+
+### 变更
+
+- **饰品失效保留：栏位属性白名单**：在末日阶段保留饰品时，饰品提供的增加或调整饰品栏位效果（Curios `SlotAttribute`）不再随其他属性一起被清除，会保持正常生效。通过饰品自身属性/NBT 添加的栏位，以及 `addTransientSlotModifiers` / `addPermanentSlotModifiers` 添加的栏位都会保留，避免缩栏位时把额外栏位中的饰品挤出。普通属性加成、tick、查询与特殊能力仍按原逻辑失效。
+
+### 兼容性与其他
+
+- 网络协议未变更，仍为协议 2；客户端与服务端都需要使用 1.1.2。
+
+### English
+
+- **Inert-curio retention: slot-attribute whitelist**: When curios are retained during the Apollyon Doom phase, their slot-increasing or slot-adjusting effects (`SlotAttribute`) no longer get cleared with the other attributes. Slot modifiers from item attributes/NBT and from `addTransientSlotModifiers` / `addPermanentSlotModifiers` all remain active, preventing slot shrinkage from ejecting items. Normal attribute bonuses, ticking, queries and special abilities remain disabled as before.
+- Network protocol unchanged (still protocol 2); both client and server must use 1.1.2.
+
 ## 1.1.0
 
 ### 新功能
