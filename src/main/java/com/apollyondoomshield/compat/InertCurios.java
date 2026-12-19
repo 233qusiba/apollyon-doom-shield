@@ -10,6 +10,7 @@ import net.minecraft.world.level.Level;
 
 import java.util.Map;
 import java.util.WeakHashMap;
+import java.util.function.Supplier;
 
 /**
  * Decides whether a curio that is currently worn should behave as if it were
@@ -19,6 +20,7 @@ public final class InertCurios {
     private static final ThreadLocal<Boolean> CHECKING_DOOM = ThreadLocal.withInitial(() -> Boolean.FALSE);
     private static final ThreadLocal<Map<Player, DoomState>> DOOM_CACHE =
             ThreadLocal.withInitial(WeakHashMap::new);
+    private static final ThreadLocal<Integer> FILTER_BYPASS_DEPTH = ThreadLocal.withInitial(() -> 0);
 
     private InertCurios() {
     }
@@ -38,6 +40,28 @@ public final class InertCurios {
             return false;
         }
         return !RevelationCompat.isWhitelisted(item);
+    }
+
+    /**
+     * Allows internal compatibility code to read an item's unfiltered Curios
+     * attribute modifiers while the normal inert filter is active.
+     */
+    public static <T> T withFilterBypassed(Supplier<T> supplier) {
+        int depth = FILTER_BYPASS_DEPTH.get();
+        FILTER_BYPASS_DEPTH.set(depth + 1);
+        try {
+            return supplier.get();
+        } finally {
+            if (depth == 0) {
+                FILTER_BYPASS_DEPTH.remove();
+            } else {
+                FILTER_BYPASS_DEPTH.set(depth);
+            }
+        }
+    }
+
+    public static boolean isFilterBypassed() {
+        return FILTER_BYPASS_DEPTH.get() > 0;
     }
 
     private static boolean isInDoom(Player player) {

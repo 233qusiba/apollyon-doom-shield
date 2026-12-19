@@ -1,0 +1,28 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.apollyondoomshield.mixin",
+  "plugin": "com.apollyondoomshield.mixin.ApollyonMixinPlugin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "compat.L2HostilityCurioCompatMixin",
+    "compat.ElytraSlotCommonModMixin",
+    "compat.IcyBypassAccessoryHandlerMixin",
+    "compat.IcyCharmStorageMixin",
+    "compat.CelestialCurioCacheMixin",
+    "compat.TotemHelperMixin",
+    "compat.BlessingBenefitsMixin",
+    "compat.BlessingEnchantmentLevelsMixin",
+    "compat.PandoraCurseHandlerMixin",
+    "compat.PandoraItemUtilMixin",
+    "compat.WornPandoraSlotMixin",
+    "compat.TheLongTravailRainStateMixin",
+    "compat.TheLongTravailMaintenanceMixin",
+    "compat.TheLongTravailSeaBottleMixin",
+    "compat.EnigmaticTravelerHatMixin",
+    "compat.CurseOfPandoraSlotAdderMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

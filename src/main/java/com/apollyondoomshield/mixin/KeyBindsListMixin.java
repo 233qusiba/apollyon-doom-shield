@@ -31,7 +31,13 @@ public abstract class KeyBindsListMixin {
         if (ClientConfig.isUiKeybindEnabled()) {
             return;
         }
-        KeyMapping[] sorted = minecraft.options.keyMappings.clone();
+        // Do not call clone() on a KeyMapping[] inside a mixin handler: Mixin 0.8.5
+        // tries to resolve the array class for the INVOKEVIRTUAL owner and fails with
+        // an NPE in ClassInfo.forName. Arrays.copyOf keeps the method owner a normal class.
+        KeyMapping[] sorted = Arrays.copyOf(
+                minecraft.options.keyMappings,
+                minecraft.options.keyMappings.length
+        );
         Arrays.sort(sorted);
 
         int nextEntry = 0;

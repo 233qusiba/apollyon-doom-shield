@@ -29,6 +29,9 @@ public final class CurioAttributeEvents {
 
     @SubscribeEvent
     public static void onCurioAttributeModifiers(CurioAttributeModifierEvent event) {
+        if (InertCurios.isFilterBypassed()) {
+            return;
+        }
         SlotContext context = event.getSlotContext();
         if (context != null && InertCurios.shouldDisableFor(context.entity(), event.getItemStack())) {
             for (Attribute attribute : new ArrayList<>(event.getModifiers().keySet())) {
